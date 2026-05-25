@@ -1,0 +1,4 @@
+interface:
+  display_name: "电商生图提示词"
+  short_description: "电商主图、详情页、买家秀的需求卡与生图提示词生成工具"
+  default_prompt: "Use $ecommerce-image-prompt 帮我把产品图和需求整理成电商生图需求卡与最终提示词。"
